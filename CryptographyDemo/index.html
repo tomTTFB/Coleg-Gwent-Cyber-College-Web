@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptography Demo</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Cryptography Demo</h1>
+    </header>
+    <nav>
+        <a href="index.html" class="active">Encoder</a>
+        <a href="about.html">about</a>
+    </nav>
+
+    <main>
+        <section class="container">
+            <h2>Caeser Cipher Encoder</h2>
+            <p>Type your message below and choose a shift value to encode it.</p>
+
+            <label for ="message">Message:</label>
+            <textarea id="message" row="4" placeholder="Enter text here..."></textarea>
+
+            <label for ="shift">Shift (1-25):</label>
+            <input type="number" id="shift" min="1" max="25" value="3">
+
+            <button id="encodeBtn">Encode Message</button>
+
+            <h3>Encoded Results:</h3>
+            <div id="result" class="output"></div>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 CyberCol Simple Cryptography Demo</p>
+        </footer>
+
+        <script src="./js/script.js"></script>
+    </main>
+</body>
+</html>
